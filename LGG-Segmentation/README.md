@@ -4,7 +4,6 @@
 
 **This repository is the code submission for the CA6001 group assignment, prepared collaboratively by Group 23.**
 
-- **Course:** CA6001 - AI Algorithms Fundamentals & Application
 - **Group members:** LIU XUANHUI, LIU YAODONG, LIU YUHAN, YU HAILANLAN
 - **Task:** binary segmentation of FLAIR abnormalities in brain MRI
 - **Submission scope:** source code, review notebooks, and compact saved experiment results. The final report, presentation slides, and presentation recording are submitted separately.
